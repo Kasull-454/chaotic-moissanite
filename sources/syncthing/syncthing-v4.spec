@@ -2,7 +2,9 @@
 %global         goipath github.com/syncthing/syncthing
 %global         tag v%{version}%{?rcnum:-rc.%{rcnum}}
 
-Name:           syncthing
+Name:           syncthing-v4
+Provides:       syncthing = %{version}-%{release}
+Conflicts:      syncthing-v3
 Summary:        Continuous File Synchronization
 Version:        2.1.3
 Release:        1%{?dist}
