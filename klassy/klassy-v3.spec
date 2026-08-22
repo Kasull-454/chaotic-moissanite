@@ -1,4 +1,6 @@
 Name:           klassy
+Provides:       klassy = %{version}-%{release}
+Conflicts:      klassy-v4
 Version:        6.7.1
 Release:        1%{?dist}
 Summary:        A highly customizable KDE Plasma Window Decoration
