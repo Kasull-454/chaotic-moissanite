@@ -11,7 +11,8 @@ NOTE: This repository may also contain generic or architecture-independent packa
 
 >**WARNING:**
 >
->* If you are using older hardware (*v1* or *v2*), do not install these packages and use standard Fedora repositories instead.
+>If you are using older hardware (*v1* or *v2*), do not install these packages and use standard Fedora repositories instead.
+>
 >Packages in this repository are compiled for **v4** or **v3** microarchitectures, and will **NOT WORK** on CPUs that lack the required hardware support, triggering an *"illegal instruction"* error or a system crash:
 >* **x86-64-v4 variants (`-v4` / `-avx` suffix):** require native support for AVX-512 instructions (**AVX512F*, **AVX512BW**, **AVX512CD**, **AVX512DQ**, **AVX512VL** — roughly Intel 11th Gen *Rocket Lake*, *Ice Lake*, Xeon Scalable, and AMD *Zen 4* / *Zen 5* CPUs and newer). Installing these kernels or packages on hardware lacking AVX-512 (v2 or v3 microarchitectures) will cause a *kernel panic* on boot.
 >* **x86-64-v3 packages:** require support for v3 line instructions: **AVX**, **AVX2**, **FMA**, **BMI1**, **BMI2**, **MOVBE**, and **LZCNT** (roughly Intel 4th Gen *Haswell* / AMD *Zen 1* CPUs and newer).
