@@ -7,6 +7,8 @@ Fork of the `gh4rib/copr-linux-cachyos` repository, extended with packages I nee
 - **x86_64-v4**: performance-optimized packages that are fully optimized for the latest CPUs have a specific build, identified by the suffix *-v4* or *-avx*.
 - **x86_64-v3**: the remaining packages in the repository.
 
+NOTE: This repository may also contain generic or architecture-independent packages (neither v3 nor v4), such as KDE plasmoids, simply to avoid creating and maintaining additional separate COPR repositories.
+
 >**WARNING:**
 >
 >Packages in this repository are compiled for **v4** or **v3** microarchitectures, and will **NOT WORK** on CPUs that lack the required hardware support, triggering an *"illegal instruction"* error or a system crash:
@@ -14,8 +16,6 @@ Fork of the `gh4rib/copr-linux-cachyos` repository, extended with packages I nee
 >* **x86-64-v3 packages:** require support for v3 line instructions: **AVX**, **AVX2**, **FMA**, **BMI1**, **BMI2**, **MOVBE**, and **LZCNT** (roughly Intel 4th Gen *Haswell* / AMD *Zen 1* CPUs and newer).
 >
 >If you are using older hardware (*v1* or *v2*), do not install these packages and use standard Fedora repositories instead.
-
->NOTE: This repository may also contain generic or architecture-independent packages (neither v3 nor v4), such as KDE plasmoids, simply to avoid creating and maintaining additional separate COPR repositories.
 
 | Requirement / Package | AVX packages (x86_64-v4) | Base packages (x86_64v3) |
 | --- | --- | --- |
