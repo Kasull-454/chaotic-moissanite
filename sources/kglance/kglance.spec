@@ -7,6 +7,8 @@ License:        MIT
 URL:            https://github.com/Lusan-sapkota/KGlance
 Source0:        %{url}/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
 
+%global optflags %{optflags} -march=x86-64-v4 -O3
+
 BuildRequires:  cmake
 BuildRequires:  extra-cmake-modules
 BuildRequires:  gcc-c++
