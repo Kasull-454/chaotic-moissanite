@@ -15,6 +15,8 @@ Fork of the `gh4rib/copr-linux-cachyos` repository, extended with packages I nee
 >
 >If you are using older hardware (*v1* or *v2*), do not install these packages and use standard Fedora repositories instead.
 
+>NOTE: This repository may also contain generic or architecture-independent packages (neither v3 nor v4), such as KDE plasmoids, simply to avoid creating and maintaining additional separate COPR repositories.
+
 | Requirement / Package | AVX packages (x86_64-v4) | Base packages (x86_64v3) |
 | --- | --- | --- |
 | **Naming Convention** | Suffix `-v4` / `-avx` (e.g., `kernel-v4`) | Standard (e.g., `kernel`) |
