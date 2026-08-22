@@ -1,6 +1,6 @@
 <div align="center">
   <h1 align="center">Chaotic-Blackbird</h2>
-  <p align="center">COPR repo compiled for x86_64-v4<br>Goodies from CachyOS ported to *Fedora 44*, *43* and *Rawhide*, highly optimized for modern CPUs</p>
+  <p align="center">COPR repo compiled for x86_64-v4<br>Goodies from CachyOS ported to *Fedora 44* , *43* and *Rawhide* , highly optimized for modern CPUs</p>
 </div>
 
 Fork of the `gh4rib/copr-linux-cachyos` repository, extended with packages I need that require recompilation for **x86_64-v4** and **x86_64v3**  microarchitecture to achieve the highest possible performance for selected compute-intensive software, while fully respecting the CachyOS philosophy brought over to Fedora:
