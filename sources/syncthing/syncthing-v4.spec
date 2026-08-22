@@ -14,7 +14,7 @@ License:        MPL-2.0
 
 URL:            https://syncthing.net
 # use official release tarball (contains vendored dependencies)
-Source0:        %{gourl}/releases/download/%{tag}/%{name}-source-%{tag}.tar.gz
+Source0: https://github.com/syncthing/syncthing/releases/tag/v%{version}/%{name}-source-v%{version}.tar.gz
 
 BuildRequires:  desktop-file-utils systemd-rpm-macros
 # Ensure we have the Go compiler and that it supports required flags
