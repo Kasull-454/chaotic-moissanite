@@ -1,4 +1,4 @@
-Name:           klassy
+Name:           klassy-v3
 Provides:       klassy = %{version}-%{release}
 Conflicts:      klassy-v4
 Version:        6.7.1
