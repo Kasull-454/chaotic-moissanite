@@ -1,0 +1,103 @@
+# Snapshot of the master branch: a pushed commit
+%global commit      d682db8ccecfaa8deb9f24171fa001937f8fbcf4
+%global shortcommit %{sub %{commit} 1 8}
+%global snapdate    20261209
+# The material-decoration release the fork is based on
+%global basever     26.11.19
+
+Name:           chiyuki-decoration
+Version:        %{basever}
+Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Summary:        KWin window decoration with MyGo buttons, a fork of Material
+
+# GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
+License:        GPL-2.0-or-later AND LGPL-2.0-or-later
+URL:            https://github.com/Kasull-454/chiyuki-decoration
+Source0:        %{url}/archive/%{commit}/chiyuki-decoration-%{shortcommit}.tar.gz
+
+BuildRequires:  cmake
+BuildRequires:  gcc-c++
+BuildRequires:  extra-cmake-modules
+BuildRequires:  cmake(KDecoration3)
+BuildRequires:  cmake(Qt6Core)
+BuildRequires:  cmake(Qt6Gui)
+BuildRequires:  cmake(Qt6Widgets)
+BuildRequires:  cmake(Qt6DBus)
+BuildRequires:  cmake(Qt6Qml)
+BuildRequires:  cmake(Qt6QmlIntegration)
+BuildRequires:  cmake(Qt6UiTools)
+BuildRequires:  cmake(KF6Config)
+BuildRequires:  cmake(KF6ConfigWidgets)
+BuildRequires:  cmake(KF6CoreAddons)
+BuildRequires:  cmake(KF6GuiAddons)
+BuildRequires:  cmake(KF6I18n)
+BuildRequires:  cmake(KF6IconThemes)
+BuildRequires:  cmake(KF6KCMUtils)
+BuildRequires:  cmake(KF6Service)
+BuildRequires:  cmake(KF6WidgetsAddons)
+BuildRequires:  cmake(KF6WindowSystem)
+# X11 support and the Wayland Alt key monitor (both optional in CMake)
+BuildRequires:  pkgconfig(x11)
+BuildRequires:  pkgconfig(xcb)
+BuildRequires:  pkgconfig(wayland-client)
+BuildRequires:  wayland-devel
+BuildRequires:  plasma-wayland-protocols-devel
+# for %%check
+BuildRequires:  cmake(Qt6Test)
+BuildRequires:  dbus-daemon
+# the KWin script test runs in Node.js
+BuildRequires:  nodejs
+
+Requires:       kwin >= 6.8
+
+# Optional: free zones of the tiling popup are placed by the MouseTiler KWin
+# script, and the "Breeze NG" title bar style reads breezengrc. Neither is
+# packaged in Fedora, so there is nothing to recommend here.
+
+# Ships the same translation catalogs (materialdecoration.mo) and the same
+# "Material Tiling Popup" KWin script, at the same paths
+Conflicts:      kwin-material-decoration
+
+%description
+MyGOterial is a window decoration for KWin (KDE Plasma 6), a fork of
+material-decoration. It keeps the locally integrated menu, menu search and
+window position restoration, and changes the buttons to the MyGo window
+controls in four sizes (S, M, L, XL), with a 44 px title bar and equal gaps
+around Close. The title bar can take the Breeze NG look (Soft, Glass or
+Aurora). The tiling popup shows layouts written in the MouseTiler format,
+editable with a live preview; halves and quarters use KWin quick tiling and
+the other zones are placed by the MouseTiler script.
+
+Personal use, mostly written with the help of an AI model.
+
+%prep
+%autosetup -n chiyuki-decoration-%{commit}
+
+%build
+%cmake -DBUILD_TESTING=ON
+%cmake_build
+
+%install
+%cmake_install
+%find_lang materialdecoration
+
+%check
+# the decoration tests run offscreen, in a private D-Bus session
+export QT_QPA_PLATFORM=offscreen
+export XDG_RUNTIME_DIR=$(mktemp -d)
+%ctest
+
+%files -f materialdecoration.lang
+%license LICENSE
+%doc README.md UPSTREAM-README.md WINDOW_RESTORATION.md
+%{_qt6_plugindir}/org.kde.kdecoration3/mygoterialdecoration.so
+%{_qt6_plugindir}/org.kde.kdecoration3.kcm/mygoterialdecoration_kcm.so
+%{_datadir}/applications/mygoterialdecoration_kcm.desktop
+%{_metainfodir}/mygoterialdecoration_kcm.json
+%dir %{_datadir}/kwin/scripts/material-tiling
+%{_datadir}/kwin/scripts/material-tiling/metadata.json
+%{_datadir}/kwin/scripts/material-tiling/contents/
+
+%changelog
+* Wed Dec 09 2026 Kasull-454 - 26.11.19-0.1.20261209gitd682db8c
+- First package: snapshot of the master branch

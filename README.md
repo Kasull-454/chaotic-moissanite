@@ -25,6 +25,7 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | :--- | :--- | :--- | :--- |
 | `sic-blackbird-beauty` | Combines parts of icon themes into a new one, light and dark (Italian only) | [spec](sources/sic-blackbird-beauty/sic-blackbird-beauty.spec) | 45+ |
 | `sic-tty` | Terminal with side tabs, SSH and distrobox | [spec](sources/sic-tty/sic-tty.spec) | 45+ |
+| `chiyuki-decoration` | KWin window decoration with MyGo buttons, a fork of Material (shown as *MyGOterial*; conflicts with `kwin-material-decoration`) | [spec](sources/chiyuki-decoration/chiyuki-decoration.spec) | 45+ |
 | `stratotanker` | Kirigami app manager for Fedora atomic desktops, a fork of bauh (conflicts with `bauh`) | [spec](sources/stratotanker/stratotanker.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
