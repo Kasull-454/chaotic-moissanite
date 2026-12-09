@@ -1,7 +1,7 @@
 # Chaotic-Moissanite
 
 RPM packages for Fedora from the Moissanite project: my KDE Plasma apps (BlackBird Beauty,
-SiC-tty…) and some builds of third-party software, sometimes optimized for performance.
+SiC-tty, StratoTanker…) and some builds of third-party software, sometimes optimized for performance.
 
 > [!WARNING]
 > **Personal use.** I build these packages for my own PC. Much of the code and the specs is
@@ -25,6 +25,7 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | :--- | :--- | :--- | :--- |
 | `sic-blackbird-beauty` | Combines parts of icon themes into a new one, light and dark (Italian only) | [spec](sources/sic-blackbird-beauty/sic-blackbird-beauty.spec) | 45+ |
 | `sic-tty` | Terminal with side tabs, SSH and distrobox | [spec](sources/sic-tty/sic-tty.spec) | 45+ |
+| `stratotanker` | Kirigami app manager for Fedora atomic desktops, a fork of bauh (conflicts with `bauh`) | [spec](sources/stratotanker/stratotanker.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
