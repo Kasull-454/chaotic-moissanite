@@ -6,6 +6,7 @@ The table below lists all packaged software alongside their official upstream re
 
 | Package Name | Upstream Repository URL | Original Author / Project | License |
 | :--- | :--- | :--- | :--- |
+| `blackbird-hud` | [https://github.com/Kasull-454/BlackBird-HUD](https://github.com/Kasull-454/BlackBird-HUD) | Kasull-454, from [Laetum Control Center](https://github.com/PcmciaKai/Laetum-Control-Center) by pcmciakai; parts from Kontrol Center, KDE Material You Colors, Modern Weather, KStats, Battery & Power Graph and the Tailscale widget (see its README) | GPL-3.0-or-later AND GPL-3.0-only AND MIT |
 | `chiyuki-decoration` | [https://github.com/Kasull-454/chiyuki-decoration](https://github.com/Kasull-454/chiyuki-decoration) | Kasull-454, fork of [material-decoration](https://github.com/guiodic/material-decoration) by guiodic (design by zzag, menu by Zren, Qt 6 port by nicman23) | GPL-2.0-or-later AND LGPL-2.0-or-later |
 | `floorp` | [https://github.com/Floorp-Projects/Floorp](https://github.com/Floorp-Projects/Floorp) | Floorp Projects, based on Firefox by Mozilla | MPL-2.0 |
 | `sic-blackbird-beauty` | [https://github.com/Kasull-454/BlackBird-Beauty](https://github.com/Kasull-454/BlackBird-Beauty) | Kasull-454 | MIT |
