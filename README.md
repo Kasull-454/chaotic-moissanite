@@ -12,7 +12,7 @@ SiC-tty, StratoTanker…) and some builds of third-party software, sometimes opt
 
 ```bash
 sudo dnf copr enable kasull/chaotic-moissanite
-sudo dnf install sic-blackbird-beauty
+sudo dnf install ...
 ```
 
 Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from the
