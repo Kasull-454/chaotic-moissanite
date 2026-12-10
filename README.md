@@ -36,14 +36,6 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
 
-### From Chaotic-Blackbird
-
-This repository was *Chaotic-Blackbird*. Its specs are still here, not built for now:
-
-- `sources/klassy`, `sources/syncthing`: builds for **x86-64-v3** and **x86-64-v4** (the `-v4`
-  ones need AVX-512 and fail with "illegal instruction" on CPUs without it);
-- `sources/kglance`, `zenv4/klassy-zenv4`.
-
 ## Credits
 
 Most third-party specs are collected and adapted from their authors' work; see
