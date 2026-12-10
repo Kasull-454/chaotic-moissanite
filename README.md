@@ -31,6 +31,7 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `blackbird-hud` | Quick-settings popup plasmoid for Plasma 6, drawn with the Plasma style (fork of Laetum Control Center) | [spec](sources/blackbird-hud/blackbird-hud.spec) | 45+ |
 | `blackbird-launcher` | Search-first application launcher plasmoid for Plasma 6 (fork of FairyWren App Menu) | [spec](sources/blackbird-launcher/blackbird-launcher.spec) | 45+ |
 | `blackbird-plasma` | Metapackage: installs BlackBird Beauty, HUD and Launcher | [spec](sources/blackbird-plasma/blackbird-plasma.spec) | 45+ |
+| `sic-tools` | Metapackage: installs SiC-tty and StratoTanker | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
