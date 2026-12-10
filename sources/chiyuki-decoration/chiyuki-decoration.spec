@@ -7,7 +7,7 @@
 
 Name:           chiyuki-decoration
 Version:        %{basever}
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin window decoration with MyGo buttons, a fork of Material
 
 # GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
@@ -74,6 +74,9 @@ Personal use, mostly written with the help of an AI model.
 %autosetup -n chiyuki-decoration-%{commit}
 
 %build
+# the code builds with -Werror, and newer KF6 (Rawhide) deprecates
+# KConfig::sync(): keep deprecation warnings as warnings
+export CXXFLAGS="%{build_cxxflags} -Wno-error=deprecated-declarations"
 %cmake -DBUILD_TESTING=ON
 %cmake_build
 
@@ -99,5 +102,9 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/kwin/scripts/material-tiling/contents/
 
 %changelog
+* Thu Dec 10 2026 Kasull-454 - 26.11.19-0.2.20261209gitd682db8c
+- Build with -Wno-error=deprecated-declarations: KConfig::sync() is
+  deprecated in Rawhide's KF6
+
 * Wed Dec 09 2026 Kasull-454 - 26.11.19-0.1.20261209gitd682db8c
 - First package: snapshot of the master branch
