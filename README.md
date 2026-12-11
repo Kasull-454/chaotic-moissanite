@@ -36,6 +36,7 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD, BlackBird Launcher and Fancy Tasks NG | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
 | `plasma-gnome-pager` | Plasma Gnome Pager by Kenan Salar (GNOME-style desktop dots), with my laptop's settings as defaults | [spec](sources/plasma-gnome-pager/plasma-gnome-pager.spec) | 45+ |
 | `fancytasksng` | Fancy Tasks NG task manager widget by Vitaliy Elin, with my laptop's settings as defaults | [spec](sources/fancytasksng/fancytasksng.spec) | 45+ |
+| `desktop-ng-full` | Metapackage: installs the packages of the [morzilla/desktop-ng](https://copr.fedorainfracloud.org/coprs/morzilla/desktop-ng/) COPR (needs that repository enabled) | [spec](sources/desktop-ng-full/desktop-ng-full.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
