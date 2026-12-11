@@ -33,8 +33,9 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `sic-tools` | Metapackage: installs SiC-tty, StratoTanker and BlackBird Beauty | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 | `layan-cursor-theme` | Layan cursor theme by vinceliuice: dark, white and border variants | [spec](sources/layan-cursor-theme/layan-cursor-theme.spec) | 45+ |
 | `mousetiler` | Mouse Tiler KWin script by rxappdev, with my laptop's settings as defaults | [spec](sources/mousetiler/mousetiler.spec) | 45+ |
-| `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD and BlackBird Launcher | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
+| `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD, BlackBird Launcher and Fancy Tasks NG | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
 | `plasma-gnome-pager` | Plasma Gnome Pager by Kenan Salar (GNOME-style desktop dots), with my laptop's settings as defaults | [spec](sources/plasma-gnome-pager/plasma-gnome-pager.spec) | 45+ |
+| `fancytasksng` | Fancy Tasks NG task manager widget by Vitaliy Elin, with my laptop's settings as defaults | [spec](sources/fancytasksng/fancytasksng.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
