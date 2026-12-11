@@ -1,5 +1,5 @@
 # Snapshot of the master branch: a pushed commit
-%global commit      45344cddc663a0b8a591108ec8de1392032fcb69
+%global commit      f337f7137e895306b3b00d1585e04cbebf87cf0e
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20261211
 # The material-decoration release the fork is based on
@@ -7,7 +7,7 @@
 
 Name:           chiyuki-decoration
 Version:        %{basever}
-Release:        0.4.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.5.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin window decoration with MyGo buttons, a fork of Material
 
 # GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
@@ -64,7 +64,8 @@ window position restoration, and changes the buttons to the MyGo window
 controls in four sizes (S, M, L, XL), with a 44 px title bar and equal gaps
 around Close. The title bar can take the Breeze NG look (Soft, Glass or
 Aurora), and the button icons can come from the system icon theme. Material's
-tiling popup is removed: use a tiling script such as MouseTiler instead.
+tiling features (tiling popup, snapped-window restoration, square corners
+for tiled windows) are removed: use a tiling script such as MouseTiler instead.
 
 Personal use, mostly written with the help of an AI model.
 
@@ -100,6 +101,10 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/kwin/scripts/material-tiling/contents/
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 26.11.19-0.5.20261211gitf337f713
+- Snapshot f337f713: snapped-window restoration and square corners for
+  tiled windows removed
+
 * Fri Dec 11 2026 Kasull-454 - 26.11.19-0.4.20261211git45344cdd
 - Snapshot 45344cdd: tiling popup removed
 
