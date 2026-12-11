@@ -2,9 +2,9 @@
 # desktop for KDE Plasma. When a new one is added, add it here and bump Version.
 
 Name:           chiyuki-plasma
-Version:        2
+Version:        3
 Release:        1%{?dist}
-Summary:        The Chiyuki desktop for KDE Plasma 6: decoration, cursors, pager and extras
+Summary:        The Chiyuki desktop for KDE Plasma 6: decoration, cursors, widgets and extras
 
 License:        LicenseRef-Fedora-Public-Domain
 URL:            https://github.com/Kasull-454/chaotic-moissanite
@@ -19,17 +19,23 @@ Requires:       layan-cursor-theme
 Requires:       mousetiler
 # GNOME-style virtual desktop pager
 Requires:       plasma-gnome-pager
+# quick-settings popup and application launcher widgets
+Requires:       blackbird-hud
+Requires:       blackbird-launcher
 
 # it replaces the two metapackages it was split into before
 Obsoletes:      chiyuki-plasma-themes < 2
 Obsoletes:      chiyuki-plasma-extra < 2
+# and blackbird-plasma, whose packages are now here and in sic-tools
+Obsoletes:      blackbird-plasma < 2
 
 %description
 A metapackage that installs the pieces of the Chiyuki desktop for KDE
 Plasma 6: the chiyuki-decoration KWin window decoration (MyGOterial), the
-Layan cursor theme, the Mouse Tiler KWin script and the Plasma Gnome Pager
-widget. It contains no files and changes no settings: choose the decoration
-and the cursors, enable the script and add the widget to a panel yourself.
+Layan cursor theme, the Mouse Tiler KWin script, and the Plasma Gnome Pager,
+BlackBird HUD and BlackBird Launcher widgets. It contains no files and
+changes no settings: choose the decoration and the cursors, enable the script
+and add the widgets to a panel yourself.
 Removing it leaves the packages installed.
 
 %prep
@@ -45,6 +51,9 @@ Removing it leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 3-1
+- Add blackbird-hud and blackbird-launcher; replaces blackbird-plasma
+
 * Fri Dec 11 2026 Kasull-454 - 2-1
 - Add plasma-gnome-pager
 
