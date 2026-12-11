@@ -2,9 +2,9 @@
 # desktop for KDE Plasma. When a new one is added, add it here and bump Version.
 
 Name:           chiyuki-plasma
-Version:        1
+Version:        2
 Release:        1%{?dist}
-Summary:        The Chiyuki desktop for KDE Plasma 6: decoration, cursors and extras
+Summary:        The Chiyuki desktop for KDE Plasma 6: decoration, cursors, pager and extras
 
 License:        LicenseRef-Fedora-Public-Domain
 URL:            https://github.com/Kasull-454/chaotic-moissanite
@@ -17,6 +17,8 @@ Requires:       chiyuki-decoration
 Requires:       layan-cursor-theme
 # KWin script to tile windows with the mouse
 Requires:       mousetiler
+# GNOME-style virtual desktop pager
+Requires:       plasma-gnome-pager
 
 # it replaces the two metapackages it was split into before
 Obsoletes:      chiyuki-plasma-themes < 2
@@ -25,9 +27,10 @@ Obsoletes:      chiyuki-plasma-extra < 2
 %description
 A metapackage that installs the pieces of the Chiyuki desktop for KDE
 Plasma 6: the chiyuki-decoration KWin window decoration (MyGOterial), the
-Layan cursor theme and the Mouse Tiler KWin script. It contains no files and
-changes no settings: choose the decoration and the cursors, and enable the
-script, in System Settings. Removing it leaves the packages installed.
+Layan cursor theme, the Mouse Tiler KWin script and the Plasma Gnome Pager
+widget. It contains no files and changes no settings: choose the decoration
+and the cursors, enable the script and add the widget to a panel yourself.
+Removing it leaves the packages installed.
 
 %prep
 # nothing to unpack
@@ -42,6 +45,9 @@ script, in System Settings. Removing it leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 2-1
+- Add plasma-gnome-pager
+
 * Fri Dec 11 2026 Kasull-454 - 1-1
 - First package: chiyuki-decoration, layan-cursor-theme, mousetiler; replaces
   chiyuki-plasma-themes and chiyuki-plasma-extra
