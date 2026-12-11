@@ -1,13 +1,13 @@
 # Snapshot of the master branch: a pushed commit
-%global commit      d682db8ccecfaa8deb9f24171fa001937f8fbcf4
+%global commit      013fc6e70d5df62c67a3d62462bfc75505680ed0
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261209
+%global snapdate    20261211
 # The material-decoration release the fork is based on
 %global basever     26.11.19
 
 Name:           chiyuki-decoration
 Version:        %{basever}
-Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.3.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin window decoration with MyGo buttons, a fork of Material
 
 # GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
@@ -102,6 +102,9 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/kwin/scripts/material-tiling/contents/
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 26.11.19-0.3.20261211git013fc6e7
+- Snapshot 013fc6e7: optional button icons from the system icon theme
+
 * Thu Dec 10 2026 Kasull-454 - 26.11.19-0.2.20261209gitd682db8c
 - Build with -Wno-error=deprecated-declarations: KConfig::sync() is
   deprecated in Rawhide's KF6
