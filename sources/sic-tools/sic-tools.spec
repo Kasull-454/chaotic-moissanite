@@ -2,7 +2,7 @@
 # one is added, add it here and bump Version.
 
 Name:           sic-tools
-Version:        2
+Version:        3
 Release:        1%{?dist}
 Summary:        The SiC tools for Fedora: SiC-tty, StratoTanker and BlackBird Beauty
 
@@ -12,7 +12,7 @@ URL:            https://github.com/Kasull-454/chaotic-moissanite
 BuildArch:      noarch
 
 Requires:       sic-tty
-Requires:       stratotanker
+Requires:       sic-stratotanker
 Requires:       sic-blackbird-beauty
 
 %description
@@ -34,6 +34,9 @@ contains no files; removing it leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 3-1
+- stratotanker is now sic-stratotanker
+
 * Fri Dec 11 2026 Kasull-454 - 2-1
 - Add sic-blackbird-beauty
 

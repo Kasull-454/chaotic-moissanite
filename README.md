@@ -27,7 +27,7 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `sic-tty` | Terminal with side tabs, SSH and distrobox | [spec](sources/sic-tty/sic-tty.spec) | 45+ |
 | `chiyuki-decoration` | KWin window decoration with MyGo buttons, a fork of Material without its tiling features (shown as *MyGOterial*; conflicts with `kwin-material-decoration`) | [spec](sources/chiyuki-decoration/chiyuki-decoration.spec) | 45+ |
 | `floorp` | Firefox-based browser, the official Floorp build repackaged (updater off) | [spec](sources/floorp/floorp.spec) | 45+ |
-| `stratotanker` | Kirigami app manager for Fedora atomic desktops, a fork of bauh (conflicts with `bauh`) | [spec](sources/stratotanker/stratotanker.spec) | 45+ |
+| `sic-stratotanker` | Kirigami app manager for Fedora atomic desktops, a fork of bauh (conflicts with `bauh`) | [spec](sources/sic-stratotanker/sic-stratotanker.spec) | 45+ |
 | `blackbird-hud` | Quick-settings popup plasmoid for Plasma 6, drawn with the Plasma style (fork of Laetum Control Center) | [spec](sources/blackbird-hud/blackbird-hud.spec) | 45+ |
 | `blackbird-launcher` | Search-first application launcher plasmoid for Plasma 6 (fork of FairyWren App Menu) | [spec](sources/blackbird-launcher/blackbird-launcher.spec) | 45+ |
 | `sic-tools` | Metapackage: installs SiC-tty, StratoTanker and BlackBird Beauty | [spec](sources/sic-tools/sic-tools.spec) | 45+ |

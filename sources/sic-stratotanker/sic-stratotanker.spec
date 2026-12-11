@@ -3,14 +3,14 @@
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20261209
 
-Name:           stratotanker
+Name:           sic-stratotanker
 Version:        0.10.7
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Kirigami application manager for Fedora atomic desktops
 
 License:        Zlib
-URL:            https://github.com/Kasull-454/StratoTanker
-Source0:        %{url}/archive/%{commit}/StratoTanker-%{shortcommit}.tar.gz
+URL:            https://github.com/Kasull-454/sic-stratotanker
+Source0:        %{url}/archive/%{commit}/sic-stratotanker-%{shortcommit}.tar.gz
 
 BuildArch:      noarch
 
@@ -38,6 +38,10 @@ Suggests:       distrobox
 # the same Python package ('bauh') and the same commands
 Conflicts:      bauh
 
+# the package was called stratotanker before; the program still is
+Provides:       stratotanker = %{version}-%{release}
+Obsoletes:      stratotanker < 0.10.7-0.2
+
 %description
 StratoTanker is a fork of bauh with a Kirigami interface for KDE Plasma on
 Fedora atomic desktops. It searches, installs, updates and removes Flatpak
@@ -46,7 +50,7 @@ programs, KDE Store content and ScramJet recipes, and updates the system image
 with ujust. A tray icon checks for updates and notifies them.
 
 %prep
-%autosetup -n StratoTanker-%{commit}
+%autosetup -n sic-stratotanker-%{commit}
 
 %generate_buildrequires
 %pyproject_buildrequires
@@ -81,5 +85,9 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/icons/hicolor/scalable/apps/stratotanker.svg
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 0.10.7-0.2.20261209git4e957345
+- Rename the package to sic-stratotanker (the program stays stratotanker),
+  as the repository is now Kasull-454/sic-stratotanker
+
 * Wed Dec 09 2026 Omar - 0.10.7-0.1.20261209git4e957345
 - First package: snapshot of the main branch
