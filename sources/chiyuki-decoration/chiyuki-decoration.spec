@@ -1,5 +1,5 @@
 # Snapshot of the master branch: a pushed commit
-%global commit      013fc6e70d5df62c67a3d62462bfc75505680ed0
+%global commit      45344cddc663a0b8a591108ec8de1392032fcb69
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20261211
 # The material-decoration release the fork is based on
@@ -7,7 +7,7 @@
 
 Name:           chiyuki-decoration
 Version:        %{basever}
-Release:        0.3.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.4.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin window decoration with MyGo buttons, a fork of Material
 
 # GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
@@ -50,12 +50,11 @@ BuildRequires:  nodejs
 
 Requires:       kwin >= 6.8
 
-# Optional: free zones of the tiling popup are placed by the MouseTiler KWin
-# script, and the "Breeze NG" title bar style reads breezengrc. Neither is
-# packaged in Fedora, so there is nothing to recommend here.
+# Optional: the "Breeze NG" title bar style reads breezengrc. Breeze NG is
+# not packaged in Fedora, so there is nothing to recommend here.
 
 # Ships the same translation catalogs (materialdecoration.mo) and the same
-# "Material Tiling Popup" KWin script, at the same paths
+# Material KWin script (used for window restoration), at the same paths
 Conflicts:      kwin-material-decoration
 
 %description
@@ -64,9 +63,8 @@ material-decoration. It keeps the locally integrated menu, menu search and
 window position restoration, and changes the buttons to the MyGo window
 controls in four sizes (S, M, L, XL), with a 44 px title bar and equal gaps
 around Close. The title bar can take the Breeze NG look (Soft, Glass or
-Aurora). The tiling popup shows layouts written in the MouseTiler format,
-editable with a live preview; halves and quarters use KWin quick tiling and
-the other zones are placed by the MouseTiler script.
+Aurora), and the button icons can come from the system icon theme. Material's
+tiling popup is removed: use a tiling script such as MouseTiler instead.
 
 Personal use, mostly written with the help of an AI model.
 
@@ -102,6 +100,9 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/kwin/scripts/material-tiling/contents/
 
 %changelog
+* Fri Dec 11 2026 Kasull-454 - 26.11.19-0.4.20261211git45344cdd
+- Snapshot 45344cdd: tiling popup removed
+
 * Fri Dec 11 2026 Kasull-454 - 26.11.19-0.3.20261211git013fc6e7
 - Snapshot 013fc6e7: optional button icons from the system icon theme
 
