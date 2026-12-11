@@ -33,9 +33,8 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `blackbird-plasma` | Metapackage: installs BlackBird Beauty, HUD and Launcher | [spec](sources/blackbird-plasma/blackbird-plasma.spec) | 45+ |
 | `sic-tools` | Metapackage: installs SiC-tty and StratoTanker | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 | `layan-cursor-theme` | Layan cursor theme by vinceliuice: dark, white and border variants | [spec](sources/layan-cursor-theme/layan-cursor-theme.spec) | 45+ |
-| `chiyuki-plasma-themes` | Metapackage: installs the Chiyuki window decoration and the Layan cursors | [spec](sources/chiyuki-plasma-themes/chiyuki-plasma-themes.spec) | 45+ |
 | `mousetiler` | Mouse Tiler KWin script by rxappdev, with my laptop's settings as defaults | [spec](sources/mousetiler/mousetiler.spec) | 45+ |
-| `chiyuki-plasma-extra` | Metapackage: installs the Chiyuki extras (for now Mouse Tiler) | [spec](sources/chiyuki-plasma-extra/chiyuki-plasma-extra.spec) | 45+ |
+| `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors and Mouse Tiler | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
