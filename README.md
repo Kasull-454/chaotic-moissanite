@@ -37,6 +37,8 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `plasma-gnome-pager` | Plasma Gnome Pager by Kenan Salar (GNOME-style desktop dots), with my laptop's settings as defaults | [spec](sources/plasma-gnome-pager/plasma-gnome-pager.spec) | 45+ |
 | `fancytasksng` | Fancy Tasks NG task manager widget by Vitaliy Elin, with my laptop's settings as defaults | [spec](sources/fancytasksng/fancytasksng.spec) | 45+ |
 | `desktop-ng-full` | Metapackage: installs the packages of the [morzilla/desktop-ng](https://copr.fedorainfracloud.org/coprs/morzilla/desktop-ng/) COPR (needs that repository enabled) | [spec](sources/desktop-ng-full/desktop-ng-full.spec) | 45+ |
+| `nbfc-linux` | NoteBook FanControl, laptop fan control service; upstream's own [spec](https://github.com/nbfc-linux/nbfc-linux/blob/main/pkgbuilds/rpm/nbfc-linux.spec), updated to the current release | [spec](sources/nbfc-linux/nbfc-linux.spec) | 45+ |
+| `moissanite-cachy-meta` | Metapackage: CachyOS sched_ext schedulers, scx tools and manager, ananicy-cpp and its CachyOS rules, from the [bieszczaders/kernel-cachyos-addons](https://copr.fedorainfracloud.org/coprs/bieszczaders/kernel-cachyos-addons/) COPR (needs that repository enabled) | [spec](sources/moissanite-cachy-meta/moissanite-cachy-meta.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.
