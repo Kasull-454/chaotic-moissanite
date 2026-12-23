@@ -1,13 +1,13 @@
 # Snapshot of the master branch: a pushed commit
-%global commit      6680f415cecc4e0639b37edb6f937d15bb3d8479
+%global commit      02c64f70a495d18e5c62bea3b4a37badda3d6aca
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261211
+%global snapdate    20261223
 # The material-decoration release the fork is based on
 %global basever     26.11.19
 
 Name:           chiyuki-decoration
 Version:        %{basever}
-Release:        0.6.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.7.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin window decoration with MyGo buttons, a fork of Material
 
 # GPL-2.0-or-later: the decoration; LGPL-2.0-or-later: the bundled libdbusmenuqt
@@ -102,6 +102,10 @@ export XDG_RUNTIME_DIR=$(mktemp -d)
 %{_datadir}/kwin/scripts/material-tiling/contents/
 
 %changelog
+* Wed Dec 23 2026 Kasull-454 - 26.11.19-0.7.20261223git02c64f70
+- Snapshot 02c64f70: close stays red with recoloured theme icons; builds
+  with KConfig 6.33 without deprecation warnings
+
 * Fri Dec 11 2026 Kasull-454 - 26.11.19-0.6.20261211git6680f415
 - Snapshot 6680f415: Chiyuki (Maui) glyphs as a third button icon style
 
