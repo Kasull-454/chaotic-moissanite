@@ -33,12 +33,13 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `sic-tools` | Metapackage: installs SiC-tty, StratoTanker and BlackBird Beauty | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 | `layan-cursor-theme` | Layan cursor theme by vinceliuice: dark, white and border variants | [spec](sources/layan-cursor-theme/layan-cursor-theme.spec) | 45+ |
 | `mousetiler` | Mouse Tiler KWin script by rxappdev, with my laptop's settings as defaults | [spec](sources/mousetiler/mousetiler.spec) | 45+ |
-| `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD, BlackBird Launcher and Fancy Tasks NG | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
+| `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD, BlackBird Launcher, Fancy Tasks NG and plasmoid-updater | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
 | `plasma-gnome-pager` | Plasma Gnome Pager by Kenan Salar (GNOME-style desktop dots), with my laptop's settings as defaults | [spec](sources/plasma-gnome-pager/plasma-gnome-pager.spec) | 45+ |
 | `fancytasksng` | Fancy Tasks NG task manager widget by Vitaliy Elin, with my laptop's settings as defaults | [spec](sources/fancytasksng/fancytasksng.spec) | 45+ |
 | `desktop-ng-full` | Metapackage: installs the packages of the [morzilla/desktop-ng](https://copr.fedorainfracloud.org/coprs/morzilla/desktop-ng/) COPR (needs that repository enabled) | [spec](sources/desktop-ng-full/desktop-ng-full.spec) | 45+ |
 | `nbfc-linux` | NoteBook FanControl, laptop fan control service; upstream's own [spec](https://github.com/nbfc-linux/nbfc-linux/blob/main/pkgbuilds/rpm/nbfc-linux.spec), updated to the current release | [spec](sources/nbfc-linux/nbfc-linux.spec) | 45+ |
 | `moissanite-cachy-meta` | Metapackage: CachyOS sched_ext schedulers, scx tools and manager, ananicy-cpp and its CachyOS rules, from the [bieszczaders/kernel-cachyos-addons](https://copr.fedorainfracloud.org/coprs/bieszczaders/kernel-cachyos-addons/) COPR (needs that repository enabled) | [spec](sources/moissanite-cachy-meta/moissanite-cachy-meta.spec) | 45+ |
+| `plasmoid-updater` | Command line updater for KDE Store widgets by uwuclxdy, built from source (Rust, crates vendored) | [spec](sources/plasmoid-updater/plasmoid-updater.spec) | 45+ |
 
 The Go apps build offline: each release of their repository carries a `-vendor` tarball with the
 Go modules, which the spec downloads as a source.

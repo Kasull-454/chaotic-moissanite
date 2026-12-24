@@ -2,7 +2,7 @@
 # desktop for KDE Plasma. When a new one is added, add it here and bump Version.
 
 Name:           chiyuki-plasma
-Version:        4
+Version:        5
 Release:        1%{?dist}
 Summary:        The Chiyuki desktop for KDE Plasma 6: decoration, cursors, widgets and extras
 
@@ -24,6 +24,8 @@ Requires:       blackbird-hud
 Requires:       blackbird-launcher
 # task manager widget
 Requires:       fancytasksng
+# updates the widgets installed from the KDE Store
+Requires:       plasmoid-updater
 
 # it replaces the two metapackages it was split into before
 Obsoletes:      chiyuki-plasma-themes < 2
@@ -34,11 +36,12 @@ Obsoletes:      blackbird-plasma < 2
 %description
 A metapackage that installs the pieces of the Chiyuki desktop for KDE
 Plasma 6: the chiyuki-decoration KWin window decoration (MyGOterial), the
-Layan cursor theme, the Mouse Tiler KWin script, and the Plasma Gnome Pager,
-BlackBird HUD, BlackBird Launcher and Fancy Tasks NG widgets. It contains no files and
-changes no settings: choose the decoration and the cursors, enable the script
-and add the widgets to a panel yourself.
-Removing it leaves the packages installed.
+Layan cursor theme, the Mouse Tiler KWin script, the Plasma Gnome Pager,
+BlackBird HUD, BlackBird Launcher and Fancy Tasks NG widgets, and
+plasmoid-updater to keep KDE Store widgets up to date. It contains no files
+and changes no settings: choose the decoration and the cursors, enable the
+script and add the widgets to a panel yourself. Removing it leaves the
+packages installed.
 
 %prep
 # nothing to unpack
@@ -53,6 +56,9 @@ Removing it leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Thu Dec 24 2026 Kasull-454 - 5-1
+- Add plasmoid-updater
+
 * Fri Dec 11 2026 Kasull-454 - 4-1
 - Add fancytasksng
 
