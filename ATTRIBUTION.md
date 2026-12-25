@@ -18,6 +18,7 @@ The table below lists all packaged software alongside their official upstream re
 | `plasmoid-updater` | [https://github.com/uwuclxdy/plasmoid-updater](https://github.com/uwuclxdy/plasmoid-updater) | uwuclxdy; bundled Rust crates listed in the package's cargo-vendor.txt | GPL-3.0-or-later (crates: MIT, Apache-2.0 and others, see the spec) |
 | `sic-blackbird-beauty` | [https://github.com/Kasull-454/BlackBird-Beauty](https://github.com/Kasull-454/BlackBird-Beauty) | Kasull-454 | MIT |
 | `sic-tty` | [https://github.com/Kasull-454/SiC-tty](https://github.com/Kasull-454/SiC-tty) | Kasull-454, from [sshgo](https://github.com/rzh0504/sshgo) by rzh0504; terminal by [Ghostty](https://github.com/ghostty-org/ghostty) (libghostty-vt) | MIT AND Apache-2.0 AND BSD-3-Clause |
+| `moissanite-tuner` | [https://github.com/Kasull-454/Moissanite-Tuner](https://github.com/Kasull-454/Moissanite-Tuner) | Kasull-454; config format from [yafti-gtk](https://github.com/ublue-os/yafti-gtk) (Universal Blue), sample texts from [Bazzite](https://github.com/ublue-os/bazzite) | MIT |
 | `sic-stratotanker` | [https://github.com/Kasull-454/sic-stratotanker](https://github.com/Kasull-454/sic-stratotanker) | Kasull-454, fork of [bauh](https://github.com/vinifmor/bauh) by vinifmor | Zlib |
 
 ---

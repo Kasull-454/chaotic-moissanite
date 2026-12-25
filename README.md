@@ -25,12 +25,13 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | :--- | :--- | :--- | :--- |
 | `sic-blackbird-beauty` | Combines parts of icon themes into a new one, light and dark (Italian only) | [spec](sources/sic-blackbird-beauty/sic-blackbird-beauty.spec) | 45+ |
 | `sic-tty` | Terminal with side tabs, SSH and distrobox | [spec](sources/sic-tty/sic-tty.spec) | 45+ |
+| `moissanite-tuner` | Browse and run the system's `ujust` recipes and scripts, also with a controller (Italian only) | [spec](sources/moissanite-tuner/moissanite-tuner.spec) | 45+ |
 | `chiyuki-decoration` | KWin window decoration with MyGo buttons, a fork of Material without its tiling features (shown as *MyGOterial*; conflicts with `kwin-material-decoration`) | [spec](sources/chiyuki-decoration/chiyuki-decoration.spec) | 45+ |
 | `floorp` | Firefox-based browser, the official Floorp build repackaged (updater off) | [spec](sources/floorp/floorp.spec) | 45+ |
 | `sic-stratotanker` | Kirigami app manager for Fedora atomic desktops, a fork of bauh (conflicts with `bauh`) | [spec](sources/sic-stratotanker/sic-stratotanker.spec) | 45+ |
 | `blackbird-hud` | Quick-settings popup plasmoid for Plasma 6, drawn with the Plasma style (fork of Laetum Control Center) | [spec](sources/blackbird-hud/blackbird-hud.spec) | 45+ |
 | `blackbird-launcher` | Search-first application launcher plasmoid for Plasma 6 (fork of FairyWren App Menu) | [spec](sources/blackbird-launcher/blackbird-launcher.spec) | 45+ |
-| `sic-tools` | Metapackage: installs SiC-tty, StratoTanker and BlackBird Beauty | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
+| `sic-tools` | Metapackage: installs SiC-tty, StratoTanker, BlackBird Beauty and Moissanite Tuner | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 | `layan-cursor-theme` | Layan cursor theme by vinceliuice: dark, white and border variants | [spec](sources/layan-cursor-theme/layan-cursor-theme.spec) | 45+ |
 | `mousetiler` | Mouse Tiler KWin script by rxappdev, with my laptop's settings as defaults | [spec](sources/mousetiler/mousetiler.spec) | 45+ |
 | `chiyuki-plasma` | Metapackage: installs the Chiyuki window decoration, the Layan cursors, Mouse Tiler, Plasma Gnome Pager, BlackBird HUD, BlackBird Launcher, Fancy Tasks NG and plasmoid-updater | [spec](sources/chiyuki-plasma/chiyuki-plasma.spec) | 45+ |
