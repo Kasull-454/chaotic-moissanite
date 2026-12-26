@@ -32,7 +32,7 @@
 %global __provides_exclude_from ^%{_libdir}/%{name}/.*$
 
 Name:           sic-tty
-Version:        0.2.0
+Version:        0.3.0
 Release:        1%{?dist}
 Summary:        Terminal with side tabs, SSH and distrobox
 
@@ -127,7 +127,11 @@ go test ./...
 %{_datadir}/kio/servicemenus/sic-tty-here.desktop
 
 %changelog
-* Thu Dec 24 2026 Kasull-454 - 0.2.0-1
+* Fri Dec 25 2026 Kasull-454 - 0.3.0-1
+- Finestre di kiriGO (libchiyuki): barra laterale di schede, host SSH e
+  distrobox, riducibile alle icone, nello stile di Plasma (Breeze, Darkly,
+  Aurora), traslucide dove lo stile lo è
+- Impostazioni nel modulo di kiriGO
 - Requires libwayland-client, caricata con dlopen per il Menu globale
 - Voce "Apri SiC-tty qui" nel menu contestuale di Dolphin
 - Opzione --workdir per aprire una scheda in una cartella
