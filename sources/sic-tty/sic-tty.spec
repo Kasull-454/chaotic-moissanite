@@ -133,6 +133,8 @@ go test ./...
   Aurora), traslucide dove lo stile lo è
 - Impostazioni nel modulo di kiriGO
 - Requires libwayland-client, caricata con dlopen per il Menu globale
+
+* Thu Dec 10 2026 Kasull-454 - 0.2.0-1
 - Voce "Apri SiC-tty qui" nel menu contestuale di Dolphin
 - Opzione --workdir per aprire una scheda in una cartella
 
