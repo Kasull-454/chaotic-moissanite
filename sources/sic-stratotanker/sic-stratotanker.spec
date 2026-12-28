@@ -13,15 +13,15 @@
 #      and published as an asset of this repository's release
 #      vendor-sic-stratotanker-%%{shortcommit}. Make it again for every new
 #      commit that changes go.mod.
-%global commit      a9b0e27bca3cbcad2412fbd57078eeef167bb242
+%global commit      9fa27b1c4c57877c5e6865e666a093161f04f12e
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261226
+%global snapdate    20261228
 %global debug_package %{nil}
 %global goipath     github.com/egoist/mygo
 
 Name:           sic-stratotanker
 Version:        2.0.0
-Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.3.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Application manager for KDE Plasma on Fedora atomic desktops
 
 # StratoTanker v2 (with the code of glazepkg in internal/glaze): GPL-3.0;
@@ -111,6 +111,9 @@ go test ./...
 %{_datadir}/icons/hicolor/scalable/apps/stratotanker.svg
 
 %changelog
+* Mon Dec 28 2026 Kasull-454 - 2.0.0-0.3.20261228git9fa27b1c
+- Snapshot 9fa27b1c: libchiyuki v0.5.4
+
 * Sat Dec 26 2026 Kasull-454 - 2.0.0-0.2.20261226gita9b0e27b
 - Snapshot a9b0e27b: libchiyuki v0.5.0; the system image (ujust update) is
   always the first update

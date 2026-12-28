@@ -11,16 +11,16 @@
 #      and published as an asset of this repository's release
 #      vendor-moissanite-tuner-%%{shortcommit}. Make it again for every new
 #      commit that changes go.mod.
-%global commit      554cc264854b2bc62a00b249f123b3b9fbbab088
+%global commit      e9db5a1346774ff578159e4b2ebcf144fad5a096
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261224
+%global snapdate    20261228
 %global debug_package %{nil}
 %global goipath     github.com/egoist/mygo
 
 Name:           moissanite-tuner
 # mygo.json says 0.0.1
 Version:        0.0.1
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Browse and run the system's ujust recipes and scripts
 
 # Moissanite Tuner, MyGo, libchiyuki: MIT; the Go modules: purego Apache-2.0,
@@ -116,5 +116,9 @@ go test ./...
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
 
 %changelog
+* Mon Dec 28 2026 Kasull-454 - 0.0.1-0.2.20261228gite9db5a13
+- Snapshot e9db5a13: kiriGO window with the sidebar logo, libchiyuki v0.5.4;
+  the window buttons' size is written with kde.WritePref
+
 * Thu Dec 24 2026 Kasull-454 - 0.0.1-0.1.20261224git554cc264
 - First package: snapshot of the main branch
