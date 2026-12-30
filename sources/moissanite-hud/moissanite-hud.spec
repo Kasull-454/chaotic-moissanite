@@ -1,13 +1,13 @@
 # Snapshot of the main branch: a pushed commit (the repository has no releases)
-%global commit      b1c201c21815a3c8560eefcf04643743938c6fff
+%global commit      d879193e40357d17e3daae4aa3c9c343670058b7
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261227
+%global snapdate    20261230
 
 %global plasmoid_id org.moissanite.hud
 
 Name:           moissanite-hud
 Version:        0.1.0
-Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.3.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Quick-settings popup for KDE Plasma 6, drawn with the Plasma style
 
 # GPL-3.0-or-later: Moissanite HUD, Laetum Control Center, Kontrol Center, Modern Weather;
@@ -96,6 +96,10 @@ grep -q '"Id": "%{plasmoid_id}"' metadata.json
 %{_datadir}/plasma/plasmoids/%{plasmoid_id}/
 
 %changelog
+* Wed Dec 30 2026 Kasull-454 - 0.1.0-0.3.20261230gitd879193e
+- Clipboard is a tab between Notifications and Performance, no longer a tile
+- Kabochon tile: switches Kabochon and Plasma mode, › opens its settings
+
 * Sun Dec 27 2026 Kasull-454 - 0.1.0-0.2.20261227gitb1c201c2
 - Renamed from blackbird-hud: Moissanite HUD, plasmoid id org.moissanite.hud
   (add it to the panel again; its own settings go to moissanite-hudrc)
