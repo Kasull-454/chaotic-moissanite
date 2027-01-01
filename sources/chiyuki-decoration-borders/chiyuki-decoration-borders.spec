@@ -1,5 +1,5 @@
 # Snapshot of the main branch: a pushed commit (the repository has no releases)
-%global commit      7a0a43f668600eda26575fe2d948a99f854bf523
+%global commit      654e53c642987fdb9e8ac77686c4d7f01fa6afb8
 %global shortcommit %{sub %{commit} 1 8}
 %global snapdate    20270101
 
@@ -8,14 +8,19 @@
 # exactly that version. Rebuild the package after every KWin update.
 %global kwin_version %(rpm -q --qf '%%{VERSION}' kwin-devel 2>/dev/null | grep -E '^[0-9.]+$' || echo 0)
 
-Name:           chiyuki-eyeliner
+Name:           chiyuki-decoration-borders
 Version:        1.0
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin effect: rounded corners, focus ring, border and shadow
 
 License:        GPL-3.0-or-later
 URL:            https://github.com/Kasull-454/chiyuki-eyeliner
 Source0:        %{url}/archive/%{commit}/chiyuki-eyeliner-%{shortcommit}.tar.gz
+
+# the package was called chiyuki-eyeliner (the effect and its repository
+# still are)
+Obsoletes:      chiyuki-eyeliner < 1.0-0.2
+Provides:       chiyuki-eyeliner = %{version}-%{release}
 
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
@@ -35,13 +40,13 @@ Requires:       kwin%{?_isa} = %{kwin_version}
 Recommends:     chiyuki-decoration
 
 %description
-Chiyuki Eyeliner is a KWin effect for KDE Plasma 6 that draws rounded
-corners, a focus ring, a border and a shadow as part of each window, so they
-follow its animations (opening, closing, moving, maximizing). It is the
-window look of Kabochon, the scrolling-tiling script, as an effect of its
-own: it needs nothing else of Kabochon, and stands aside when Kabochon's own
-copy is loaded. Turn it on in System Settings > Window Management > Desktop
-Effects.
+Chiyuki Eyeliner (packaged as chiyuki-decoration-borders) is a KWin effect
+for KDE Plasma 6 that draws rounded corners, a focus ring, a border and a
+shadow as part of each window, so they follow its animations (opening,
+closing, moving, maximizing). It is the window look of Kabochon, the
+scrolling-tiling script, as an effect of its own: it needs nothing else of
+Kabochon, and stands aside when Kabochon's own copy is loaded. Turn it on in
+System Settings > Window Management > Desktop Effects.
 
 Personal use, mostly written with the help of an AI model.
 
@@ -68,5 +73,9 @@ grep -rqF --include=build.ninja --include=flags.make \
 %{_datadir}/kwin/shaders/chiyuki_eyeliner_*
 
 %changelog
+* Fri Jan 01 2027 Kasull-454 - 1.0-0.2.20270101git654e53c6
+- Renamed from chiyuki-eyeliner: chiyuki-decoration-borders
+- Snapshot 654e53c6: borders and focus ring on maximized windows too
+
 * Fri Jan 01 2027 Kasull-454 - 1.0-0.1.20270101git7a0a43f6
 - First package: snapshot of the main branch

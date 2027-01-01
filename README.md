@@ -23,14 +23,14 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 
 | Package | What it is | Spec | Fedora |
 | :--- | :--- | :--- | :--- |
-| `chiyuki-kde-meta` | Metapackage: the Chiyuki look, the Chiyuki window decoration and the Chiyuki Eyeliner KWin effect | [spec](sources/chiyuki-kde-meta/chiyuki-kde-meta.spec) | 45+ |
+| `chiyuki-kde-meta` | Metapackage: the Chiyuki look, the Chiyuki window decoration and the Chiyuki Eyeliner KWin effect (`chiyuki-decoration-borders`) | [spec](sources/chiyuki-kde-meta/chiyuki-kde-meta.spec) | 45+ |
 | `desktop-ng-full` | Metapackage: installs the packages of the [morzilla/desktop-ng](https://copr.fedorainfracloud.org/coprs/morzilla/desktop-ng/) COPR (needs that repository enabled) | [spec](sources/desktop-ng-full/desktop-ng-full.spec) | 45+ |
 | `moissanite-cachy-meta` | Metapackage: CachyOS sched_ext schedulers, scx tools and manager, ananicy-cpp and its CachyOS rules, from the [bieszczaders/kernel-cachyos-addons](https://copr.fedorainfracloud.org/coprs/bieszczaders/kernel-cachyos-addons/) COPR (needs that repository enabled) | [spec](sources/moissanite-cachy-meta/moissanite-cachy-meta.spec) | 45+ |
 | `moissanite-kde-meta` | Metapackage: Moissanite HUD, Moissanite Launcher, Fancy Tasks NG, Plasma Gnome Pager, plasmoid-updater, Mouse Tiler, the Layan cursors, Moissanite Tuner and the SiC tools (formerly `chiyuki-plasma`) | [spec](sources/moissanite-kde-meta/moissanite-kde-meta.spec) | 45+ |
 | `sic-tools` | Metapackage: installs SiC-tty, StratoTanker and Moissanite Tuner (BlackBird Beauty is now a Flatpak) | [spec](sources/sic-tools/sic-tools.spec) | 45+ |
 | | | | |
 | `chiyuki-decoration` | KWin window decoration with MyGo buttons, a fork of Material without its tiling features (shown as *MyGOterial*; conflicts with `kwin-material-decoration`) | [spec](sources/chiyuki-decoration/chiyuki-decoration.spec) | 45+ |
-| `chiyuki-eyeliner` | KWin effect: rounded corners, focus ring, border and shadow drawn as part of each window (Kabochon's window look on its own; rebuilt for each KWin release) | [spec](sources/chiyuki-eyeliner/chiyuki-eyeliner.spec) | 45+ |
+| `chiyuki-decoration-borders` | KWin effect Chiyuki Eyeliner: rounded corners, focus ring, border and shadow drawn as part of each window (Kabochon's window look on its own; rebuilt for each KWin release; formerly `chiyuki-eyeliner`) | [spec](sources/chiyuki-decoration-borders/chiyuki-decoration-borders.spec) | 45+ |
 | `fancytasksng` | Fancy Tasks NG task manager widget by Vitaliy Elin, with my laptop's settings as defaults | [spec](sources/fancytasksng/fancytasksng.spec) | 45+ |
 | `floorp` | Firefox-based browser, the official Floorp build repackaged (updater off) | [spec](sources/floorp/floorp.spec) | 45+ |
 | `layan-cursor-theme` | Layan cursor theme by vinceliuice: dark, white and border variants | [spec](sources/layan-cursor-theme/layan-cursor-theme.spec) | 45+ |

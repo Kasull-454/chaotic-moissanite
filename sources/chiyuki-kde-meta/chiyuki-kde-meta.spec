@@ -4,7 +4,7 @@
 # chiyuki-expose), add it here and bump Version.
 
 Name:           chiyuki-kde-meta
-Version:        1
+Version:        2
 Release:        1%{?dist}
 Summary:        The Chiyuki look for KDE Plasma 6: window decoration and effects
 
@@ -16,14 +16,14 @@ BuildArch:      noarch
 # KWin window decoration (MyGOterial)
 Requires:       chiyuki-decoration
 # KWin effect: rounded corners, focus ring, border and shadow
-Requires:       chiyuki-eyeliner
+Requires:       chiyuki-decoration-borders
 
 %description
 A metapackage that installs the Chiyuki look for KDE Plasma 6: the
 chiyuki-decoration KWin window decoration (MyGOterial) and the Chiyuki
-Eyeliner KWin effect. It contains no files and changes no settings: choose the
-decoration and enable the effect yourself. Removing it leaves the packages
-installed.
+Eyeliner KWin effect (chiyuki-decoration-borders). It contains no files and
+changes no settings: choose the decoration and enable the effect yourself.
+Removing it leaves the packages installed.
 
 %prep
 # nothing to unpack
@@ -38,5 +38,8 @@ installed.
 # none: a metapackage
 
 %changelog
+* Fri Jan 01 2027 Kasull-454 - 2-1
+- chiyuki-eyeliner is now chiyuki-decoration-borders
+
 * Fri Jan 01 2027 Kasull-454 - 1-1
 - First package: chiyuki-decoration, chiyuki-eyeliner
