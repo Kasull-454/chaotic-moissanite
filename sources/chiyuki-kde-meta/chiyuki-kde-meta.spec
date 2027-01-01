@@ -1,0 +1,42 @@
+# Metapackage: no files of its own, it pulls in the Chiyuki look for KDE
+# Plasma: the window decoration and the KWin effects. The rest of Moissanite's
+# KDE pieces are in moissanite-kde-meta. When a new one is added (next:
+# chiyuki-expose), add it here and bump Version.
+
+Name:           chiyuki-kde-meta
+Version:        1
+Release:        1%{?dist}
+Summary:        The Chiyuki look for KDE Plasma 6: window decoration and effects
+
+License:        LicenseRef-Fedora-Public-Domain
+URL:            https://github.com/Kasull-454/chaotic-moissanite
+
+BuildArch:      noarch
+
+# KWin window decoration (MyGOterial)
+Requires:       chiyuki-decoration
+# KWin effect: rounded corners, focus ring, border and shadow
+Requires:       chiyuki-eyeliner
+
+%description
+A metapackage that installs the Chiyuki look for KDE Plasma 6: the
+chiyuki-decoration KWin window decoration (MyGOterial) and the Chiyuki
+Eyeliner KWin effect. It contains no files and changes no settings: choose the
+decoration and enable the effect yourself. Removing it leaves the packages
+installed.
+
+%prep
+# nothing to unpack
+
+%build
+# nothing to build
+
+%install
+# nothing to install
+
+%files
+# none: a metapackage
+
+%changelog
+* Fri Jan 01 2027 Kasull-454 - 1-1
+- First package: chiyuki-decoration, chiyuki-eyeliner
