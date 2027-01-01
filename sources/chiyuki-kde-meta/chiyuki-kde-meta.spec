@@ -4,7 +4,9 @@
 # chiyuki-expose), add it here and bump Version.
 
 Name:           chiyuki-kde-meta
-Version:        3
+# 1.0.3 sorts below the old plain numbers (1, 2, 3): the epoch keeps it newer
+Epoch:          1
+Version:        1.0.3
 Release:        1%{?dist}
 Summary:        The Chiyuki look for KDE Plasma 6: window decoration, effects and apps' look
 
@@ -41,6 +43,9 @@ leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Fri Jan 01 2027 Kasull-454 - 1:1.0.3-1
+- Version numbers as 1.0.x from now on (epoch 1 over the old 1, 2, 3)
+
 * Fri Jan 01 2027 Kasull-454 - 3-1
 - Add chiyuki-makeup
 
