@@ -4,9 +4,9 @@
 # chiyuki-expose), add it here and bump Version.
 
 Name:           chiyuki-kde-meta
-Version:        2
+Version:        3
 Release:        1%{?dist}
-Summary:        The Chiyuki look for KDE Plasma 6: window decoration and effects
+Summary:        The Chiyuki look for KDE Plasma 6: window decoration, effects and apps' look
 
 License:        LicenseRef-Fedora-Public-Domain
 URL:            https://github.com/Kasull-454/chaotic-moissanite
@@ -17,13 +17,16 @@ BuildArch:      noarch
 Requires:       chiyuki-decoration
 # KWin effect: rounded corners, focus ring, border and shadow
 Requires:       chiyuki-decoration-borders
+# editor of the common look of the libchiyuki apps
+Requires:       chiyuki-makeup
 
 %description
 A metapackage that installs the Chiyuki look for KDE Plasma 6: the
-chiyuki-decoration KWin window decoration (MyGOterial) and the Chiyuki
-Eyeliner KWin effect (chiyuki-decoration-borders). It contains no files and
-changes no settings: choose the decoration and enable the effect yourself.
-Removing it leaves the packages installed.
+chiyuki-decoration KWin window decoration (MyGOterial), the Chiyuki Eyeliner
+KWin effect (chiyuki-decoration-borders) and Chiyuki MakeUp, the editor of the
+common look of the libchiyuki apps. It contains no files and changes no
+settings: choose the decoration and enable the effect yourself. Removing it
+leaves the packages installed.
 
 %prep
 # nothing to unpack
@@ -38,6 +41,9 @@ Removing it leaves the packages installed.
 # none: a metapackage
 
 %changelog
+* Fri Jan 01 2027 Kasull-454 - 3-1
+- Add chiyuki-makeup
+
 * Fri Jan 01 2027 Kasull-454 - 2-1
 - chiyuki-eyeliner is now chiyuki-decoration-borders
 
