@@ -11,16 +11,16 @@
 #      and published as an asset of this repository's release
 #      vendor-chiyuki-makeup-%%{shortcommit}. Make it again for every new
 #      commit that changes go.mod.
-%global commit      9db90f4a6b24e072c788478630da356dcc5789f5
+%global commit      7c57e98de869711b08af289797a40b9a221ed801
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20270101
+%global snapdate    20270102
 %global debug_package %{nil}
 %global goipath     github.com/egoist/mygo
 
 Name:           chiyuki-makeup
 # no version in the code yet
 Version:        0.0.1
-Release:        0.1.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Editor of the common look of the Chiyuki (libchiyuki) apps
 
 # Chiyuki MakeUp, MyGo, libchiyuki: MIT; the Go modules: purego Apache-2.0,
@@ -94,5 +94,9 @@ go test ./...
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
+* Sat Jan 02 2027 Kasull-454 - 0.0.1-0.2.20270102git7c57e98d
+- Snapshot 7c57e98d: libchiyuki v0.5.11; kde.SetAppID before the first
+  window
+
 * Fri Jan 01 2027 Kasull-454 - 0.0.1-0.1.20270101git9db90f4a
 - First package: snapshot of the main branch

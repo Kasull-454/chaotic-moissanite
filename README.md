@@ -42,7 +42,6 @@ Atomic systems (Silverblue, Kinoite, Bazzite…): download the `.repo` file from
 | `nbfc-linux` | NoteBook FanControl, laptop fan control service; upstream's own [spec](https://github.com/nbfc-linux/nbfc-linux/blob/main/pkgbuilds/rpm/nbfc-linux.spec), updated to the current release | [spec](sources/nbfc-linux/nbfc-linux.spec) | 45+ |
 | `plasma-gnome-pager` | Plasma Gnome Pager by Kenan Salar (GNOME-style desktop dots), with my laptop's settings as defaults | [spec](sources/plasma-gnome-pager/plasma-gnome-pager.spec) | 45+ |
 | `plasmoid-updater` | Command line updater for KDE Store widgets by uwuclxdy, built from source (Rust, crates vendored) | [spec](sources/plasmoid-updater/plasmoid-updater.spec) | 45+ |
-| `sic-blackbird-beauty` | Combines parts of icon themes into a new one, light and dark (Italian only) | [spec](sources/sic-blackbird-beauty/sic-blackbird-beauty.spec) | 45+ |
 | `sic-stratotanker` | App manager for KDE Plasma on Fedora atomic desktops, in Go and kiriGO (v2; v1 was a fork of bauh) | [spec](sources/sic-stratotanker/sic-stratotanker.spec) | 45+ |
 | `sic-tty` | Terminal with side tabs, SSH and distrobox | [spec](sources/sic-tty/sic-tty.spec) | 45+ |
 

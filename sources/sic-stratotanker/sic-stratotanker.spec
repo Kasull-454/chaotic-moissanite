@@ -13,15 +13,15 @@
 #      and published as an asset of this repository's release
 #      vendor-sic-stratotanker-%%{shortcommit}. Make it again for every new
 #      commit that changes go.mod.
-%global commit      69187f94cb555d62a07dc9bf9c44902ede447533
+%global commit      bc1c647e13fe65f239c75898ea190bb746e74daa
 %global shortcommit %{sub %{commit} 1 8}
-%global snapdate    20261229
+%global snapdate    20270102
 %global debug_package %{nil}
 %global goipath     github.com/egoist/mygo
 
 Name:           sic-stratotanker
 Version:        2.0.0
-Release:        0.4.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.5.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        Application manager for KDE Plasma on Fedora atomic desktops
 
 # StratoTanker v2 (with the code of glazepkg in internal/glaze): GPL-3.0;
@@ -111,6 +111,10 @@ go test ./...
 %{_datadir}/icons/hicolor/scalable/apps/stratotanker.svg
 
 %changelog
+* Sat Jan 02 2027 Kasull-454 - 2.0.0-0.5.20270102gitbc1c647e
+- Snapshot bc1c647e: libchiyuki v0.5.11; one Aspetto section in the
+  settings, kiriGO's, with the sidebar row after its own
+
 * Tue Dec 29 2026 Kasull-454 - 2.0.0-0.4.20261229git69187f94
 - Snapshot 69187f94: libchiyuki v0.5.7; kde.SetAppID before the first
   window, so [App][stratotanker] in chiyukiappsrc applies from the start
