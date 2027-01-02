@@ -10,15 +10,15 @@
 
 Name:           chiyuki-decoration-borders
 Version:        1.0
-Release:        0.2.%{snapdate}git%{shortcommit}%{?dist}
+Release:        0.3.%{snapdate}git%{shortcommit}%{?dist}
 Summary:        KWin effect: rounded corners, focus ring, border and shadow
 
 License:        GPL-3.0-or-later
-URL:            https://github.com/Kasull-454/chiyuki-eyeliner
-Source0:        %{url}/archive/%{commit}/chiyuki-eyeliner-%{shortcommit}.tar.gz
+URL:            https://github.com/Kasull-454/chiyuki-decoration-borders
+Source0:        %{url}/archive/%{commit}/chiyuki-decoration-borders-%{shortcommit}.tar.gz
 
-# the package was called chiyuki-eyeliner (the effect and its repository
-# still are)
+# the package was called chiyuki-eyeliner (the effect still is; its
+# repository is chiyuki-decoration-borders now)
 Obsoletes:      chiyuki-eyeliner < 1.0-0.2
 Provides:       chiyuki-eyeliner = %{version}-%{release}
 
@@ -51,7 +51,7 @@ System Settings > Window Management > Desktop Effects.
 Personal use, mostly written with the help of an AI model.
 
 %prep
-%autosetup -n chiyuki-eyeliner-%{commit}
+%autosetup -n chiyuki-decoration-borders-%{commit}
 
 %build
 %cmake -DKDE_INSTALL_QTPLUGINDIR=%{_qt6_plugindir}
@@ -73,6 +73,10 @@ grep -rqF --include=build.ninja --include=flags.make \
 %{_datadir}/kwin/shaders/chiyuki_eyeliner_*
 
 %changelog
+* Sat Jan 02 2027 Kasull-454 - 1.0-0.3.20270101git654e53c6
+- The sources from the renamed repository, chiyuki-decoration-borders:
+  its archive unpacks into a folder of that name
+
 * Fri Jan 01 2027 Kasull-454 - 1.0-0.2.20270101git654e53c6
 - Renamed from chiyuki-eyeliner: chiyuki-decoration-borders
 - Snapshot 654e53c6: borders and focus ring on maximized windows too
